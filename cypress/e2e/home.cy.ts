@@ -55,7 +55,7 @@ context('Statistics Dashboard', () => {
       cy.get(selCountryNav).contains('Bulgaria').should('exist');
       cy.get(selCountryNav).contains('Croatia').should('not.exist');
 
-      cy.get(selCountryNav).contains('Bulgaria').click(force);
+      cy.get(selCountryNav).contains('Bulgaria').click();
       cy.wait(delayMapUpdate);
 
       cy.get(selCountryNav).contains('Norway').should('not.exist');
